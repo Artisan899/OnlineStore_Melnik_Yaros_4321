@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(#f4f7f4 20%, #7718cf 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.page {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header-icons-right {
+    display: flex;
+    gap: 25px;
+}
+
+.back-btn {
+    color: #3d2a6e;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+.back-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #3d2a6e;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.icon-btn:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.icon-btn img {
+    width: 26px;
+    height: 26px;
+}
+
+.menu-fieldset {
+    border: 1px solid rgba(61, 42, 110, 0.2);
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.menu-fieldset legend {
+    font-weight: 700;
+    color: #3d2a6e;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.menu-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.menu-btn {
+    background: rgba(255, 255, 255, 0.5);
+    color: #3d2a6e;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    border: 1px solid rgba(61, 42, 110, 0.2);
+    text-transform: uppercase;
+    min-width: 140px;
+    text-align: center;
+}
+
+.menu-btn:hover {
+    background: rgba(61, 42, 110, 0.15);
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    color: #3d2a6e;
+    margin-bottom: 25px;
+}
+
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.slider-container a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.slider-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #e0e0e0;
+    border: none;
+    font-size: 28px;
+    font-weight: bold;
+    color: #3d2a6e;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.arrow:hover {
+    background: #ffffff;
+}
+
+.prev { left: 8px; }
+.next { right: 8px; }
+
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 24px;
+    width: 400px;
+    min-height: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-title {
+    font-weight: 700;
+    font-size: 25px;
+    color: #2d1854;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+.card-specs {
+    font-size: 20px;
+    color: #4a3a6e;
+    margin-bottom: 10px;
+    line-height: 1.6;
+    width: 100%;
+}
+
+.card-price {
+    font-weight: 800;
+    font-size: 22px;
+    color: #3d2a6e;
+    margin-bottom: 12px;
+    width: 100%;
+}
+
+.detail-link {
+    background: #3d2a6e;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.detail-link:hover {
+    background: #2d1854;
+}
+
+.buy-block {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.counter-btn {
+    background: #e0e0e0;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    color: #3d2a6e;
+    cursor: pointer;
+}
+
+.counter-value {
+    font-weight: 700;
+    font-size: 16px;
+    color: #3d2a6e;
+    min-width: 20px;
+    text-align: center;
+}
+
+footer {
+    margin-top: 40px;
+    border-top: 1px solid rgba(61, 42, 110, 0.2);
+}
+
+footer p {
+    text-align: center;
+    color: whitesmoke;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 1100px) {
+    .card-grid {
+        flex: 1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 16px;
+        min-height: 360px;
+    }
+
+    main .page {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    h2 { width: 100%; }
+
+    main .page .menu-fieldset {
+        flex: 0 0 160px;
+        position: sticky;
+        top: 20px;
+    }
+
+    .menu-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .slider-container { height: 160px; }
+    .card-title { font-size: 18px; }
+    .card-specs { font-size: 14px; }
+    .card-price { font-size: 18px; }
+}
+
+@media (max-width: 650px) {
+    main .page {
+        gap: 3%;
+    }
+
+    main .page .menu-fieldset {
+        flex: 0 0 100px;
+        padding: 10px 12px;
+        margin-bottom: 0;
+    }
+
+    .menu-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu-fieldset legend { font-size: 12px; }
+
+    .menu-btn {
+        font-size: 11px;
+        padding: 5px 10px;
+        min-width: 100px;
+        width: 100px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .card {
+        padding: 10px;
+        min-height: 100px;
+    }
+
+    .slider-container { height: 120px; }
+    .card-title { font-size: 14px; }
+    .card-specs { font-size: 11px; }
+    .card-price { font-size: 14px; }
+    .detail-link { font-size: 11px; padding: 5px 12px; }
+}

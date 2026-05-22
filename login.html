@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:title" content="Магазин компьютерных комплектующих">
+    <meta property="og:description" content="Интернет-магазин компьютерных комплектующих">
+    <meta property="og:image" content="http://127.0.0.1:5500/images/orig.jpg">
+    <meta property="og:type" content="website">
+
+    <title>Вход</title>
+    <link rel="icon" type="image/svg+xml" href="/images/SVGsFiles/cart.svg">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+
+<header>
+    <div class="page">
+        <div class="header-icons">
+            <a href="/home.html" class="back-btn">&#8249; Вернуться</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+        <h2>Вход</h2>
+
+        <form action="/home.html" method="get" class="auth-form">
+            <fieldset>
+                <legend>Вход в аккаунт</legend>
+                
+                <label for="login">Логин<em>*</em></label>
+                <input name="login" id="login" type="text" placeholder="Введите логин" maxlength="30" required>
+                
+                <label for="password">Пароль<em>*</em></label>
+                <input type="password" name="password" placeholder="Введите пароль" id="password" maxlength="20" required>
+            </fieldset>
+
+            <div class="button-group">
+                <input type="submit" value="Войти">
+                <input type="reset" value="Очистить">
+            </div>
+        </form>
+
+        <p class="auth-link">Нет аккаунта? <a href="register.html">Создать</a></p>
+    </div>
+</main>
+
+</body>
+</html>

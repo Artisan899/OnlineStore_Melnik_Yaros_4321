@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:title" content="Магазин компьютерных комплектующих">
+    <meta property="og:description" content="Интернет-магазин компьютерных комплектующих">
+    <meta property="og:image" content="http://127.0.0.1:5500/images/orig.jpg">
+    <meta property="og:type" content="website">
+    
+    <title>Корзина</title>
+    <link rel="icon" type="image/svg+xml" href="/images/SVGsFiles/cart.svg">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/cart.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="page">
+        <div class="header-icons">
+            <a href="home.html" class="back-btn">&#8249; Вернуться</a>
+            <div class="header-icons-right">
+                <a href="cart.html" class="icon-btn">
+                    <img src="/images/SVGsFiles/cart.svg" alt="Корзина" width="26" height="26">
+                    Корзина
+                </a>
+                <a href="login.html" class="icon-btn">
+                    <img src="/images/SVGsFiles/user.svg" alt="Войти" width="26" height="26">
+                    Войти
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+        <h2>Корзина</h2>
+
+        <div class="cart-layout">
+            <div class="cart-items" id="cartItems"></div>
+            
+            <form class="cart-form" id="orderForm">
+                <fieldset>
+                    <legend>Способ получения</legend>
+                    <div class="radio-group">
+                        <input type="radio" name="delivery" id="pickup" value="pickup" checked>
+                        <label for="pickup">Самовывоз</label>
+                        <input type="radio" name="delivery" id="delivery" value="delivery">
+                        <label for="delivery">Доставка</label>
+                    </div>
+                </fieldset>
+
+                <fieldset id="pickupFields">
+                    <legend>Самовывоз</legend>
+                    <label for="store">Адрес магазина</label>
+                    <select id="store">
+                        <option>ул. Ленина, 12</option>
+                        <option>пр. Мира, 45</option>
+                        <option>ул. Пушкина, 8</option>
+                    </select>
+                    <label for="pickupDate">Дата</label>
+                    <input type="date" id="pickupDate">
+                </fieldset>
+
+                <fieldset id="deliveryFields" style="display:none;">
+                    <legend>Доставка</legend>
+                    <label for="address">Адрес</label>
+                    <input type="text" id="address" placeholder="Улица, дом, квартира">
+                    <label for="deliveryDate">Дата</label>
+                    <input type="date" id="deliveryDate">
+                    <label for="pickupTime">Время</label>
+                    <select id="pickupTime">
+                        <option>09:00 - 12:00</option>
+                        <option>12:00 - 15:00</option>
+                        <option>15:00 - 18:00</option>
+                        <option>18:00 - 21:00</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Контакты</legend>
+                    <label for="phone">Телефон<em>*</em></label>
+                    <input type="tel" id="phone" placeholder="+7XXXXXXXXXX" required>
+                    <label for="email">Электронная почта<em>*</em></label>
+                    <input type="email" id="email" placeholder="example@mail.ru" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Дополнительно</legend>
+                    <label for="comment">Комментарий к заказу</label>
+                    <textarea id="comment" placeholder="Укажите комментарий к заказу"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Итого к оплате:</legend>
+                    <div id="totalPrice" style="font-size: 22px; font-weight: 800; color: #3d2a6e; text-align: center;">0 ₽</div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Статистика корзины</legend>
+                    <div class="chart-container">
+                        <canvas id="cartChart"></canvas>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Оформить заказ</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="page">
+        <p>Этот сайт представляет собой учебный продукт. Все товары и цены являются вымышленными и не являются публичной офертой.</p>
+    </div>
+</footer>
+
+<script src="/js/cart.js"></script>
+
+</body>
+</html>

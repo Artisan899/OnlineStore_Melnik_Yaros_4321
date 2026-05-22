@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:title" content="Магазин компьютерных комплектующих">
+    <meta property="og:description" content="Интернет-магазин компьютерных комплектующих">
+    <meta property="og:image" content="http://127.0.0.1:5500/images/orig.jpg">
+    <meta property="og:type" content="website">
+
+    <title>Регистрация</title>
+    <link rel="icon" type="image/svg+xml" href="/images/SVGsFiles/cart.svg">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+
+<header>
+    <div class="page">
+        <div class="header-icons">
+            <a href="home.html" class="back-btn">&#8249; Вернуться</a>
+            <div class="header-icons-right">
+                <a href="login.html" class="icon-btn">
+                    <img src="/images/SVGsFiles/user.svg" alt="Войти" width="26" height="26">
+                    Войти
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+        <h2>Регистрация</h2>
+
+        <form action="home.html" method="get" class="auth-form" id="registerForm">
+            <fieldset>
+                <legend>Тип лица</legend>
+                <div class="radio-group">
+                    <input type="radio" name="personType" id="physical" value="physical" checked>
+                    <label for="physical">Физическое лицо</label>
+                    
+                    <input type="radio" name="personType" id="legal" value="legal">
+                    <label for="legal">Юридическое лицо</label>
+                </div>
+            </fieldset>
+
+            <fieldset id="physicalFields">
+                <legend>Личные данные</legend>
+                
+                <label for="surname">Фамилия<em>*</em></label>
+                <input type="text" name="surname" id="surname" placeholder="Ваша фамилия" maxlength="30" required>
+                
+                <label for="name">Имя<em>*</em></label>
+                <input type="text" name="name" id="name" placeholder="Ваше имя" maxlength="30" required>
+                
+                <label for="patronymic">Отчество</label>
+                <input type="text" name="patronymic" id="patronymic" placeholder="Ваше отчество" maxlength="30">
+                
+                <label for="email">Электронная почта<em>*</em></label>
+                <input type="email" id="email" placeholder="example@mail.ru" required>
+
+                <label for="loginPhysical">Желаемый логин<em>*</em></label>
+                <input type="text" name="loginPhysical" id="loginPhysical" placeholder="Введите желаемый логин" maxlength="30">
+            </fieldset>
+
+            <fieldset id="legalFields" style="display: none;">
+                <legend>Данные организации</legend>
+                
+                <label for="ogrn">ОГРН<em>*</em></label>
+                <input type="text" name="ogrn" id="ogrn" placeholder="ОГРН организации" maxlength="13">
+
+                <label for="loginLegal">Желаемый логин<em>*</em></label>
+                <input type="text" name="loginLegal" id="loginLegal" placeholder="Введите желаемый логин" maxlength="30">
+            </fieldset>
+
+            <fieldset>
+                <legend>Пароль</legend>
+                
+                <label for="pass1">Пароль<em>*</em></label>
+                <input type="password" name="pass1" id="pass1" placeholder="Введите пароль" maxlength="20" required>
+                
+                <label for="pass2">Повторите пароль<em>*</em></label>
+                <input type="password" name="pass2" id="pass2" placeholder="Повторите пароль" maxlength="20" required>
+            </fieldset>
+
+            <div class="button-group">
+                <input type="submit" value="Зарегистрироваться">
+                <input type="reset" value="Очистить">
+            </div>
+        </form>
+    </div>
+</main>
+
+
+<script src="/js/auth.js"></script>
+
+</body>
+</html>

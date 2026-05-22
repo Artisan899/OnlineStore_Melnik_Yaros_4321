@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:title" content="Магазин компьютерных комплектующих">
+    <meta property="og:description" content="Интернет-магазин компьютерных комплектующих">
+    <meta property="og:image" content="http://127.0.0.1:5500/images/orig.jpg">
+    <meta property="og:type" content="website">
+
+    <title>Раздел оперативной памяти</title>
+    <link rel="icon" type="image/svg+xml" href="/images/SVGsFiles/cart.svg">
+    <link rel="stylesheet" href="/css/home.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="page">
+        <div class="header-icons">
+            <a href="/home.html" class="back-btn">&#8249; Вернуться</a>
+            <div class="header-icons-right">
+                <a href="/cart.html" class="icon-btn">
+                    <img src="/images/SVGsFiles/cart.svg" alt="Корзина" width="26" height="26">
+                    Корзина
+                </a>
+                <a href="/login.html" class="icon-btn">
+                    <img src="/images/SVGsFiles/user.svg" alt="Войти" width="26" height="26">
+                    Войти
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+        <h2>Оперативная память</h2>
+        <fieldset class="menu-fieldset">
+            <legend>Категории</legend>
+            <div class="menu-buttons">
+                <a href="gpus.html" class="menu-btn">Видеокарты</a>
+                <a href="cpus.html" class="menu-btn">Процессоры</a>
+                <a href="motherboards.html" class="menu-btn">Мат. платы</a>
+                <a href="cases.html" class="menu-btn">Корпуса</a>
+                <a href="psu.html" class="menu-btn">Блоки питания</a>
+            </div>
+        </fieldset>
+        <div class="card-grid"></div>
+    </div>
+</main>
+
+<footer>
+    <div class="page">
+        <p>Этот сайт представляет собой учебный продукт. Все товары и цены являются вымышленными и не являются публичной офертой.</p>
+    </div>
+</footer>
+
+<script src="/js/cart-common.js"></script>
+<script src="/js/create-card.js"></script>
+<script src="/js/data/ram.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+.cart-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+.cart-items {
+    flex: 1;
+    min-width: 300px;
+}
+.cart-form {
+    flex: 0 0 320px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+}
+.cart-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.cart-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+.cart-info {
+    flex: 1;
+}
+.cart-name,
+.cart-price {
+    font-weight: 700;
+    color: #2d1854;
+}
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart-controls button {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: none;
+    background: #e0e0e0;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #3d2a6e;
+}
+.cart-controls span {
+    font-weight: 700;
+    min-width: 20px;
+    text-align: center;
+}
+.cart-form fieldset {
+    border: 1px solid rgba(61,42,110,0.3);
+    border-radius: 12px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.cart-form legend {
+    font-weight: 700;
+    color: #3d2a6e;
+    padding: 0 10px;
+    font-size: 14px;
+}
+.cart-form label {
+    display: block;
+    margin: 5px 0 2px;
+    font-weight: 600;
+    color: #3d2a6e;
+    font-size: 13px;
+}
+.cart-form input[type="text"],
+.cart-form input[type="tel"],
+.cart-form input[type="email"],
+.cart-form input[type="date"],
+.cart-form select,
+.cart-form textarea {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid rgba(61,42,110,0.3);
+    border-radius: 8px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+.cart-form textarea {
+    width: 100%;
+    max-width: 100%;
+    min-height: 45px;
+    max-height: 120px;
+    resize: vertical;
+}
+.cart-form .radio-group label {
+    display: inline;
+    margin-right: 15px;
+    font-weight: 400;
+}
+.cart-form button[type="submit"] {
+    background: #3d2a6e;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.chart-container {
+    width: 50%;
+    max-width: 200px;
+    margin: 15px auto;
+}
